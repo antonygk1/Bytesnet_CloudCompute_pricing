@@ -1,0 +1,14 @@
+{
+  "name": "pricing-model",
+  "in": "query",
+  "required": false,
+  "schema": {
+    "type": "string",
+    "description": "The pricing model to use",
+    "enum": [
+      "on-demand",
+      "savings",
+      "instance-savings"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "windows-servers",
+  "in": "query",
+  "description": "The windows servers (for vCPUs) needed",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0
+  }
+}

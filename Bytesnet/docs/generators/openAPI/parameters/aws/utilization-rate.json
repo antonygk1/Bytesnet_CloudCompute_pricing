@@ -1,0 +1,12 @@
+{
+  "name": "utilization-rate",
+  "in": "query",
+  "description": "The expected utilization rate as a percentage",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "default": 0,
+    "minimum": 1,
+    "maximum": 100
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "get": {
+    "summary": "Retrieve a pricing estimate for Bytesnet additional options",
+    "description": "Retrieve a pricing estimate for Bytesnet additional options, based on parameters in the request",
+    "tags": [
+      "Access Bytesnet Additional Options Pricing By Criteria"
+    ],
+    "parameters": [
+      {
+        "$ref": "../../../parameters/term.json"
+      },
+      {
+        "$ref": "../../../parameters/firewall.json"
+      },
+      {
+        "$ref": "../../../parameters/windows-servers.json"
+      },
+      {
+        "$ref": "../../../parameters/data-replication.json"
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "Successfully retrieved additional options pricing estimate by criteria",
+        "content": {
+          "json": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "../../../schemas/cost.json"
+              }
+            }
+          }
+        }
+      },
+      "204": {
+        "$ref": "../../../responses/no-content.json"
+      },
+      "400": {
+        "$ref": "../../../responses/bad-request.json"
+      },
+      "406": {
+        "$ref": "../../../responses/unsupported-response-type.json"
+      },
+      "415": {
+        "$ref": "../../../responses/unsupported-request-type.json"
+      },
+      "422": {
+        "$ref": "../../../responses/unprocessable-entity.json"
+      },
+      "5XX": {
+        "$ref": "../../../responses/server-error.json"
+      }
+    }
+  }
+}

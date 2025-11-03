@@ -1,0 +1,10 @@
+{
+  "name": "connectivity",
+  "in": "query",
+  "description": "The required data transfer rate (Megabit), rounds up to nearest offered rate",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "minimum": 0
+  }
+}

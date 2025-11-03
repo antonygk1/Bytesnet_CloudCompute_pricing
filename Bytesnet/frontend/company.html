@@ -1,0 +1,44 @@
+<div class="tab-pane fade"
+     id="company-${company.id}"
+     role="tabpanel"
+     aria-labelledby="${company.id}-tab">
+
+    <form>
+        <div class="table-div">
+            <table class="table table-sm path-tables">
+                <thead>
+                <tr>
+                    <th>property</th>
+                    <th>input</th>
+                    <th>selected</th>
+                </tr>
+                </thead>
+            </table>
+        </div>
+
+        <div class="comparison text-center">
+            <h2>Total Price Comparison</h2>
+            <table class="table">
+                <thead>
+                <tr>
+                    <th>Bytesnet</th>
+                    <th>${company.name}</th>
+                </tr>
+                </thead>
+                <tr>
+                    <td><p><b class="float-start">Summary:</b></p>
+                        <ul class="bytesnet-summary"></ul>
+                    </td>
+                    <td><p><b class="float-start">Summary:</b></p>
+                        <ul class="${company.id}-summary"></ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Total price per month:</b> €<span class="bytesnet-total">0</span></td>
+                    <td><b>Total price per month:</b> $<span class="${company.id}-total">0</span></td>
+                </tr>
+            </table>
+            <button class="button refresh slider__button" type="submit">Refresh</button>
+        </div>
+    </form>
+</div>

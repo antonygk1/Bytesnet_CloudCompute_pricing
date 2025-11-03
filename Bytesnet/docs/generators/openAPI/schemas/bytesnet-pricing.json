@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "hpc-pricing": {
+      "$ref": "./cost.json"
+    },
+    "additional-costs": {
+      "$ref": "./additional-costs.json"
+    },
+    "total-cost": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}

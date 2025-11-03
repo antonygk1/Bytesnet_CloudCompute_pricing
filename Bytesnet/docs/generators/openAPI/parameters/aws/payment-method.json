@@ -1,0 +1,14 @@
+{
+  "name": "payment-method",
+  "in": "query",
+  "required": false,
+  "schema": {
+    "type": "string",
+    "description": "How the payment will be made",
+    "enum": [
+      "upfront",
+      "partial",
+      "no-upfront"
+    ]
+  }
+}

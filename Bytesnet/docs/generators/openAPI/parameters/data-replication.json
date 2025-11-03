@@ -1,0 +1,11 @@
+{
+  "name": "data-replication",
+  "in": "query",
+  "description": "Include the data replication option",
+  "required": false,
+  "schema": {
+    "type": "boolean",
+    "default": false
+  },
+  "allowEmptyValue": true
+}

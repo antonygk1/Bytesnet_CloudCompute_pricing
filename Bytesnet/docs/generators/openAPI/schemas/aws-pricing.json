@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "hpc-pricing": {
+      "$ref": "./cost.json"
+    },
+    "elastic-block-storage-pricing": {
+      "$ref": "./cost.json"
+    },
+    "data-transfer-cost": {
+      "$ref": "./cost.json"
+    },
+    "total-cost": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}

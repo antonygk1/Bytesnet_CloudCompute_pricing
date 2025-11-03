@@ -1,0 +1,10 @@
+{
+  "name": "term",
+  "in": "query",
+  "description": "Duration of the agreement in months, rounds to nearest offered term",
+  "required": false,
+  "schema": {
+    "type": "string",
+    "default": "12-month"
+  }
+}

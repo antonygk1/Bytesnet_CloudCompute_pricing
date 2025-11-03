@@ -1,0 +1,38 @@
+Processor Cores vCPU (IaaS),1,6.1,5.08
+Memory vGB RAM (IaaS),1,3.95,3.29
+TB Storage HDD (IaaS),1,20.32,16.93
+TB Storage SSD (IaaS),1,67.73,56.44
+HPC,,,
+Processor Cores vCPU (HPC),1,7.45,6.21
+Memory vGB RAM (HPC),1,5.05,4.21
+TB Storage HDD (HPC),1,25.39,21.16
+TB Storage SSD (HPC),1,67.73,56.44
+TB Storage DDN (HPC) primair,1,8.7,7.25
+NVIDIA (HPC),,,
+A100 NVIDIA 1/1 (HPC),1,900,750
+A100 NVIDIA 1/1  vCPU (HPC),1,238.46,198.72
+A100 NVIDIA 1/1  vGB RAM  (HPC),1,"2,586.62","2,155.52"
+A100 NVIDIA 1/1  SSD/NVMe  (HPC),1,244.58,203.81
+A100 NVIDIA 1/2 (HPC),1,648,540
+A100 NVIDIA 1/2  vCPU (HPC),1,171.69,143.08
+A100 NVIDIA 1/2  vGB RAM  (HPC),1,"1,862.37","1,551.97"
+A100 NVIDIA 1/2  SSD/NVMe  (HPC),1,176.09,146.75
+A100 NVIDIA 1/4 (HPC),1,324,270
+A100 NVIDIA 1/4  vCPU (HPC),1,85.85,71.54
+A100 NVIDIA 1/4  vGB RAM  (HPC),1,931.18,775.99
+A100 NVIDIA 1/4  SSD/NVMe  (HPC),1,88.05,73.37
+A100 NVIDIA 1/8 (HPC),1,135,112.5
+A100 NVIDIA 1/8  vCPU (HPC),1,35.77,29.81
+A100 NVIDIA 1/8  vGB RAM  (HPC),1,387.99,323.33
+A100 NVIDIA 1/8  SSD/NVMe  (HPC),1,36.69,30.57
+Connectiviteit,,,
+DC connectiviteit 100 Mbit,1,84,70
+DC connectiviteit 200 Mbit,1,168,140
+DC connectiviteit 500 Mbit,1,252,210
+DC connectiviteit 1 Gbit,1,840,700
+Replicatie software,,,
+Datareplicatie (storage of compute),1,50,41.67
+,,,
+Firewall Fortigate Fortinet  per VDOM,1,210,175
+,,,
+Windows Server 2022 per vCPU,1,15,12.5

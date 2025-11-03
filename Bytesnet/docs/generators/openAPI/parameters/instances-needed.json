@@ -1,0 +1,11 @@
+{
+  "name": "instances-needed",
+  "in": "query",
+  "description": "The instances needed",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0
+  }
+}

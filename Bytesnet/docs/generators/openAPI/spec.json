@@ -1,0 +1,27 @@
+{
+  "openapi":"3.0.2",
+  "info": {
+    "title":"Bytesnet Project API Design",
+    "description": "An API to access information regarding HPC pricing. <br> This API supports JSON media-types. <br> Also note that by \"access X\" , we mean CRUD operations can be acted upon \"X\". <br> Where relevant, valid date formats are of the form: <br>`yyyy-MM-dd'T'HH:mm:ss.SSS`<br>`yyyy-MM-dd'T'HH:mm:ss.SSS`<br>`dd MMM yyyy HH:mm:ss zzz`<br>`yyyy-MM-dd`",
+    "version":"1.0"
+  },
+  "tags": [],
+  "servers": [],
+  "paths": {
+    "/aws" : {
+      "$ref": "./paths/aws/requests.json"
+    },
+    "/bytesnet/additional": {
+      "$ref": "./paths/bytesnet/additional/requests.json"
+    },
+    "/bytesnet/iaas": {
+      "$ref": "./paths/bytesnet/iaas/requests.json"
+    },
+    "/bytesnet/hpc": {
+      "$ref": "./paths/bytesnet/hpc/requests.json"
+    },
+    "/bytesnet/connectivity": {
+      "$ref": "./paths/bytesnet/connectivity/requests.json"
+    }
+  }
+}

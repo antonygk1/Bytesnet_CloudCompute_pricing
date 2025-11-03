@@ -1,0 +1,11 @@
+{
+  "name": "memory",
+  "in": "query",
+  "description": "The memory needed (GB)",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0
+  }
+}

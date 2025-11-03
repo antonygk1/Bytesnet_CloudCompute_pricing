@@ -1,0 +1,11 @@
+{
+  "name": "firewall",
+  "in": "query",
+  "description": "Include the firewall option",
+  "required": false,
+  "schema": {
+    "type": "boolean",
+    "default": false
+  },
+  "allowEmptyValue": true
+}

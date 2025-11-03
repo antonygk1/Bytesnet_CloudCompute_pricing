@@ -1,0 +1,7 @@
+{
+  "name": "IMPLEMENTATION ON HOLD",
+  "in": "query",
+  "schema": {
+    "type": "string"
+  }
+}

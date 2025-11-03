@@ -1,0 +1,47 @@
+{
+  "get": {
+    "summary": "Retrieve a pricing estimate for Bytesnet connectivity",
+    "description": "Retrieve a pricing estimate for connectivity, based on parameters in the request",
+    "tags": [
+      "Access Bytesnet Connectivity Pricing By Criteria"
+    ],
+    "parameters": [
+      {
+        "$ref": "../../../parameters/term.json"
+      },
+      {
+        "$ref": "../../../parameters/connectivity.json"
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "Successfully retrieved connectivity pricing estimate by criteria",
+        "content": {
+          "json": {
+            "schema": {
+              "$ref": "../../../schemas/cost.json"
+            }
+          }
+        }
+      },
+      "204": {
+        "$ref": "../../../responses/no-content.json"
+      },
+      "400": {
+        "$ref": "../../../responses/bad-request.json"
+      },
+      "406": {
+        "$ref": "../../../responses/unsupported-response-type.json"
+      },
+      "415": {
+        "$ref": "../../../responses/unsupported-request-type.json"
+      },
+      "422": {
+        "$ref": "../../../responses/unprocessable-entity.json"
+      },
+      "5XX": {
+        "$ref": "../../../responses/server-error.json"
+      }
+    }
+  }
+}

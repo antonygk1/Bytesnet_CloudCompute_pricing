@@ -1,0 +1,30 @@
+{
+  "name": "instance-requirements",
+  "in": "query",
+  "description": "The per instance requirements",
+  "required": false,
+  "content": {
+    "application/json": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "cpus": {
+            "type": "number",
+            "default": 0,
+            "minimum": 0
+          },
+          "memory": {
+            "type": "number",
+            "default": 0,
+            "minimum": 0
+          },
+          "gpus": {
+            "type": "number",
+            "default": 0,
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

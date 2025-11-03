@@ -1,0 +1,74 @@
+{
+  "get": {
+    "summary": "Retrieve a pricing estimate for AWS",
+    "description": "Retrieve a pricing estimate for AWS, based on parameters in the request",
+    "tags": [
+      "Access AWS Pricing By Criteria"
+    ],
+    "parameters": [
+      {
+        "$ref": "../../parameters/instances-needed.json"
+      },
+      {
+        "$ref": "../../parameters/instance-requirements.json"
+      },
+      {
+        "$ref": "../../parameters/os.json"
+      },
+      {
+        "$ref": "../../parameters/aws/bottleneck.json"
+      },
+      {
+        "$ref": "../../parameters/aws/utilization-rate.json"
+      },
+      {
+        "$ref": "../../parameters/aws/pricing-model.json"
+      },
+      {
+        "$ref": "../../parameters/term.json"
+      },
+      {
+        "$ref": "../../parameters/aws/payment-method.json"
+      },
+      {
+        "$ref": "../../parameters/aws/workload-type.json"
+      },
+      {
+        "$ref": "../../parameters/connectivity.json"
+      },
+      {
+        "$ref": "../../parameters/aws/data-transfer.json"
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "Successfully retrieved pricing estimate by criteria",
+        "content": {
+          "json": {
+            "schema": {
+              "$ref": "../../schemas/aws-pricing.json"
+            }
+          }
+        }
+      },
+      "204": {
+        "$ref": "../../responses/no-content.json"
+      },
+      "400": {
+        "$ref": "../../responses/bad-request.json"
+      },
+      "406": {
+        "$ref": "../../responses/unsupported-response-type.json"
+      },
+      "415": {
+        "$ref": "../../responses/unsupported-request-type.json"
+      },
+      "422": {
+        "$ref": "../../responses/unprocessable-entity.json"
+      },
+      "5XX": {
+        "$ref": "../../responses/server-error.json"
+      }
+    }
+  }
+}

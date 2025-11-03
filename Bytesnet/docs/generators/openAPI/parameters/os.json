@@ -1,0 +1,9 @@
+{
+  "name": "os",
+  "in": "query",
+  "required": false,
+  "schema": {
+    "type": "string",
+    "description": "The OS to run"
+  }
+}

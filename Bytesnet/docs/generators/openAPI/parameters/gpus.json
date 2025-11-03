@@ -1,0 +1,11 @@
+{
+  "name": "gpus",
+  "in": "query",
+  "description": "The GPUs needed",
+  "required": false,
+  "schema": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "cost": {
+      "type": "number",
+      "minimum": 0
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

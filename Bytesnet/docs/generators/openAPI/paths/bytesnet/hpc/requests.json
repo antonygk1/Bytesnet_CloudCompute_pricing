@@ -1,0 +1,83 @@
+{
+  "get": {
+    "summary": "Retrieve a pricing estimate for Bytesnet",
+    "description": "Retrieve a pricing estimate for Bytesnet, based on parameters in the request",
+    "tags": [
+      "Access Bytesnet Pricing By Criteria"
+    ],
+    "parameters": [
+      {
+        "$ref": "../../../parameters/term.json"
+      },
+      {
+        "$ref": "../../../parameters/vcpus.json"
+      },
+      {
+        "$ref": "../../../parameters/memory.json"
+      },
+      {
+        "$ref": "../../../parameters/storage.json"
+      },
+      {
+        "name": "a100nvidia",
+        "in": "query",
+        "description": "The A100 Nvidias needed",
+        "required": false,
+        "content": {
+          "application/json": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "amount": {
+                  "type": "number",
+                  "default": 0,
+                  "minimum": 0
+                },
+                "unit-size": {
+                  "type": "string",
+                  "description": "the fraction of an nvidia gpu per unit of amount",
+                  "enum": [
+                    "one",
+                    "half",
+                    "fourth",
+                    "eighth"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "Successfully retrieved pricing estimate by criteria",
+        "content": {
+          "json": {
+            "schema": {
+              "$ref": "../../../schemas/cost.json"
+            }
+          }
+        }
+      },
+      "204": {
+        "$ref": "../../../responses/no-content.json"
+      },
+      "400": {
+        "$ref": "../../../responses/bad-request.json"
+      },
+      "406": {
+        "$ref": "../../../responses/unsupported-response-type.json"
+      },
+      "415": {
+        "$ref": "../../../responses/unsupported-request-type.json"
+      },
+      "422": {
+        "$ref": "../../../responses/unprocessable-entity.json"
+      },
+      "5XX": {
+        "$ref": "../../../responses/server-error.json"
+      }
+    }
+  }
+}

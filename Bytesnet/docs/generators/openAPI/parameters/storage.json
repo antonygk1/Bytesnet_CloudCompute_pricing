@@ -1,0 +1,23 @@
+{
+  "name": "storage",
+  "in": "query",
+  "description": "The storage needed (TB)",
+  "required": false,
+  "content": {
+    "application/json": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number",
+            "default": 0,
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}
